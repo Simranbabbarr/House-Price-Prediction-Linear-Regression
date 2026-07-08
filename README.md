@@ -71,9 +71,15 @@ This is my first regression project, and I plan to improve it by:
 
 - Trying Ridge and Lasso Regression
 - Performing feature engineering
-- Using cross-validation
-- Comparing Linear Regression with Random Forest and XGBoost
-- Improving the model's prediction accuracy
+
+  ## Project Updates
+
+The project has been extended to include regularization techniques:
+
+- Ridge Regression (L2)
+- Lasso Regression (L1)
+
+These models are compared with Linear Regression to study the effect of regularization on model performance.
 
 ## Note
 
